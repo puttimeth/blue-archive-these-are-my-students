@@ -1770,7 +1770,6 @@ export const studentData = {
     armorType: "HeavyArmor",
     availability: "Unique",
     nameTh: "มาโคโตะ (ชุดว่ายน้ำ)",
-    isJpOnly: true,
   },
   10147: {
     defaultOrder: 268,
@@ -1783,7 +1782,6 @@ export const studentData = {
     armorType: "ElasticArmor",
     availability: "Unique",
     nameTh: "ซัตสึกิ (ชุดว่ายน้ำ)",
-    isJpOnly: true,
   },
   10148: {
     defaultOrder: 270,
@@ -1796,7 +1794,6 @@ export const studentData = {
     armorType: "Unarmed",
     availability: "Fest",
     nameTh: "อิโรฮะ (ชุดว่ายน้ำ)",
-    isJpOnly: true,
   },
   10149: {
     defaultOrder: 272,
@@ -3040,7 +3037,6 @@ export const studentData = {
     armorType: "Unarmed",
     availability: "Fest",
     nameTh: "อิบูกิ (ชุดว่ายน้ำ)",
-    isJpOnly: true,
   },
   20061: {
     defaultOrder: 274,
@@ -3405,7 +3401,6 @@ export const studentData = {
     armorType: "HeavyArmor",
     availability: "Event",
     nameTh: "จิอากิ (ชุดว่ายน้ำ)",
-    isJpOnly: true,
   },
   26017: {
     defaultOrder: 280,
