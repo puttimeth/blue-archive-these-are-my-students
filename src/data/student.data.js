@@ -1806,7 +1806,6 @@ export const studentData = {
     armorType: "Unarmed",
     availability: "Regular",
     nameTh: "โคโคโระ",
-    isJpOnly: true,
   },
   10150: {
     defaultOrder: 273,
@@ -1819,7 +1818,6 @@ export const studentData = {
     armorType: "Unarmed",
     availability: "Regular",
     nameTh: "โคโตเนะ",
-    isJpOnly: true,
   },
   10151: {
     defaultOrder: 275,
