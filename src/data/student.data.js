@@ -1873,6 +1873,19 @@ export const studentData = {
     nameTh: "มานามิ",
     isJpOnly: true,
   },
+  10155: {
+    defaultOrder: 283,
+    nameEn: "Shimiko (Magical)",
+    school: "Trinity",
+    defaultStar: 3,
+    squadType: "Main",
+    tacticRole: "DamageDealer",
+    bulletType: "Explosion",
+    armorType: "LightArmor",
+    availability: "Regular",
+    nameTh: "ชิมิโกะ (เมจิคัล)",
+    isJpOnly: true,
+  },
   13000: {
     defaultOrder: 14,
     nameEn: "Akane",
@@ -3699,4 +3712,5 @@ export const studentDefaultOrderSortData = [
   "26017",
   "10154",
   "20064",
+  "10155",
 ];
